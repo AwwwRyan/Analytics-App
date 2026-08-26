@@ -3,3 +3,11 @@
 *.test
 /bin/
 /tmp/
+
+# Local planning/memory docs — private working notes, not for the public repo
+decisions.md
+plan.md
+test.md
+CLAUDE.md
+CODEBASE_GUIDE.md
+HANDBOOK.md
